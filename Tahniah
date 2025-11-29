@@ -1,0 +1,11 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Popup Alert</title>
+</head>
+<body>
+  <button onclick="alert('Tahniah! Anda telah menang Hadiah!')">Tekan Sini</button>
+</body>
+</html>
+```
